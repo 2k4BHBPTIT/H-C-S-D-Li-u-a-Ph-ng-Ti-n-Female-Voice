@@ -1,0 +1,13 @@
+librosa
+numpy
+torch
+torchaudio
+speechbrain
+transformers
+huggingface_hub
+faiss-cpu
+pymongo
+silero-vad
+soundfile
+pydub
+streamlit
